@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Keerthi Yarashi</h1>
-<h3 align="center">CSE Student @ Dayananda Sagar College of Engineering | ML Engineer | Backend Developer | GenAI Engineer</h3>
+<h3 align="center">CSE Student @ Dayananda Sagar College of Engineering  | Backend Developer | AI Engineer</h3>
 
 <p align="center">
 <a href="https://www.linkedin.com/in/keerthi-yarashi-26ab2b335">
