@@ -24,13 +24,7 @@
 * ⚡ Selected Contributor at **GirlScript Summer of Code (GSSoC)** and an active participant in hackathons and technical communities.
 * 📌 Open to internships, collaborations, and ML/AI backend opportunities.
 
----
 
-### 🏆 Achievements
-
-* 🥇 **Ranked 80th among 5,000+ participants** in the HCLTech x HackerEarth AMPlified ML Challenge (about 100 colleges, nominated by my college as one of 50 students), with a score of 99.83. Learned NLP techniques from scratch during the one-week challenge.
-
----
 
 ### 🛠️ Tech Stack
 
@@ -134,6 +128,12 @@
 * Source citations, a deterministic calculator, evidence validation, bounded self-correction and abstention (LangGraph, SSE streaming, semantic caching)
 * **17/17 Recall@5** on a 20-query benchmark; context-expansion time cut from 15.93 s to 0.58 s
 * **Stack:** FastAPI, LangGraph, Next.js, Supabase pgvector, Neo4j
+
+---
+
+### 🏆 Achievements
+
+* 🥇 **Ranked 80th among 5,000+ participants** in the HCLTech x HackerEarth AMPlified ML Challenge (about 100 colleges, nominated by my college as one of 50 students), with a score of 99.83. Learned NLP techniques from scratch during the one-week challenge.
 
 ---
 
