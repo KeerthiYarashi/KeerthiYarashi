@@ -21,7 +21,6 @@
 * 🔎 Built code-analysis tools with **tree-sitter** and Python **ast**, and evidence-checked LLM answers with source citations.
 * 🌱 Currently deepening my skills in Machine Learning, NLP, Transformers, Fine-Tuning, and Agentic AI, and practicing DSA in C++.
 * 🐳 Learning and applying **Docker and containerized deployment** for AI/ML applications.
-* ⚡ Selected Contributor at **GirlScript Summer of Code (GSSoC)** and an active participant in hackathons and technical communities.
 * 📌 Open to internships, collaborations, and ML/AI backend opportunities.
 
 
